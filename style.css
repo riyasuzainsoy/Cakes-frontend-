@@ -1,0 +1,76 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+body{
+    font-family: "Lato", sans-serif;
+}
+
+nav,footer{
+    /* background-color: #3c096c; */
+    background: linear-gradient(to right,#3c096c,#7b2cbf);
+}
+.search-btn{
+    border: 1px solid #fff;
+    color: #fff;
+}
+main,section{
+    background-color: #F8F2EB;
+}
+.carousel-container img{
+    height: 500px;
+    
+}
+section hr{
+    width: 25%;
+    border: 3px solid #5B3A29;
+    text-align: center;
+    border-radius: 10px;
+    margin: 20px auto;
+}
+section h2{
+    color: #5B3A29;
+}
+.card-body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.card-body a{
+    background-color: #355C67;
+    border: 1px solid #355C67;
+    font-size: 20px;
+    padding: 5px 20px;
+}
+.card-body img{
+    height: 200px;
+    object-fit: fill;
+}
+.card{
+    height: 450px;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: all 0.35s ease;
+    
+    box-shadow:
+        0 4px 8px rgba(0,0,0,0.04),
+        0 12px 24px rgba(0,0,0,0.06),
+        0 24px 48px rgba(0,0,0,0.08);
+}
+.card-body p{
+    color:#D97A5C;
+}
+.card-body h5{
+    color: #5B3A29;
+}
+footer{
+    height: 50px;
+}
+footer.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+footer.container p{
+    color: #fff;
+    margin-bottom: 0 ;
+}
